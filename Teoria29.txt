@@ -1,7 +1,11 @@
+Zad1
 W CSR (Client-Side Rendering) przeglądarka pobiera z serwera niemal pusty plik HTML oraz duży plik JavaScript. Dopiero ten skrypt JS uruchamia się na urządzeniu użytkownika i dynamicznie buduje (renderuje) całą zawartość strony od zera.
-
 W SSR (Server-Side Rendering) serwer wykonuje kod aplikacji przy każdym żądaniu, generuje pełny, gotowy plik HTML z wypełnioną treścią i wysyła go do przeglądarki. Użytkownik od razu widzi zawartość, a w tle pobiera się minimalny JavaScript, który odpowiada za interaktywność (tzw. hydracja).
-
 Główną zaletą CSR jest wyjątkowo płynne działanie strony po jej początkowym załadowaniu. Przechodzenie między podstronami nie wymaga przeładowywania całej witryny, co daje wrażenie korzystania z aplikacji desktopowej (SPA) i odciąża serwer, który zajmuje się jedynie serwowaniem statycznych plików.
-
 Główną zaletą SSR jest błyskawiczne wyświetlenie pierwszej zawartości użytkownikowi (krótki czas FCP) oraz znakomite wsparcie dla SEO. Ponieważ roboty wyszukiwarek (np. Google) natychmiast otrzymują kompletny plik HTML z całą treścią, strona jest znacznie łatwiejsza do zaindeksowania i pozycjonowania.
+
+Zad2
+Użyłbym SSR ponieważ przeglądarka od razu dostaje kod html przez co może łatwiej i szybciej proponować ją użytkownikowi nie traci czasu i nie renderuje się dopiero po wejściu tam przez użytkownika. Serwer od razu widzi treść strony i może ją proponować użytkownikowi.
+
+Zad3
+SSG jest lepsze tam gdzie praktycznie nie planujemy updatować strony w nowe treści i te treść jest taka sama dla każdego i przy każdym wejściu wtedy nie traci się czasu na renderowanie strony przy każdym odwiedzeniu. Konkretnym przykładem dla tego może być na przykład zakładka "O nas" na stronie firmy gdzie historia frimy się nie zmieni a jej rozwój jest bardzo rzadki gdyż historię buduje się latami.
